@@ -1,0 +1,243 @@
+{
+    "name": "Taboo2",
+    "id": "d276f56d-4776-4457-ae3a-0fb034aaa87b",
+    "version": 1,
+    "code": "T2",
+    "icon": "",
+    "meta": {
+        "dirty": []
+    },
+    "cards": [
+        {
+            "name": "Marcus Sengstacke",
+            "id": "60362-t",
+            "amount": 2,
+            "front": {
+                "name": "Marcus Sengstacke",
+                "copyright": "© 2026 FFG",
+                "classes": [
+                    "rogue"
+                ],
+                "collection_icon": "<image src=\"./icons/andre.svg\" color=\"inverted\">",
+                "collection_number": "12",
+                "cost": "3",
+                "flavor_text": "\"I am certain this city will know of your accomplishments.\"<br>",
+                "health": "1",
+                "icons": "WI",
+                "illustration": "./img/Taboo2/Marcus.jpg",
+                "illustration_pan_x": 115.0,
+                "illustration_pan_y": 260.0,
+                "illustration_scale": 1.2,
+                "illustrator": "Illus. Derek D. Edgell",
+                "level": "0",
+                "sanity": "2",
+                "slots": [
+                    "ally"
+                ],
+                "subtitle": "Wealthy Benefactor",
+                "text": "Mutated.\nYou gain 1 additional resource during the upkeep phase.\n<for> After you fail a skill test: Either exhaust<br>Marcus Sengstacke or deal 1 horror to him. <br>",
+                "traits": "Ally. Patron.",
+                "type": "asset"
+            },
+            "back": {
+                "type": "player"
+            }
+        },
+        {
+            "name": "Marcus Sengstacke",
+            "id": "60375-t",
+            "amount": 2,
+            "front": {
+                "name": "Marcus Sengstacke",
+                "copyright": "© 2026 FFG",
+                "classes": [
+                    "rogue"
+                ],
+                "collection_icon": "<image src=\"./icons/andre.svg\" color=\"inverted\">",
+                "collection_number": "25",
+                "cost": "2",
+                "flavor_text": "\"I am certain this city will know of your accomplishments.\"<br>",
+                "health": "1",
+                "icons": "WI",
+                "illustration": "./img/Taboo2/Marcus.jpg",
+                "illustration_pan_x": 115.0,
+                "illustration_pan_y": 260.0,
+                "illustration_scale": 1.2,
+                "illustrator": "Illus. Derek D. Edgell",
+                "level": "2",
+                "sanity": "3",
+                "slots": [
+                    "ally"
+                ],
+                "subtitle": "Wealthy Benefactor",
+                "text": "Mutated.\nYou gain 1 additional resource during the upkeep phase.\n<for> After you fail a skill test: Either exhaust<br>Marcus Sengstacke or deal 1 horror to him.<br>",
+                "traits": "Ally. Patron.",
+                "type": "asset"
+            },
+            "back": {
+                "type": "player"
+            }
+        },
+        {
+            "name": "Out the Door",
+            "id": "60370-t",
+            "front": {
+                "name": "Out the Door",
+                "copyright": "© 2026 FFG",
+                "classes": [
+                    "rogue"
+                ],
+                "collection_icon": "<image src=\\\"./icons/andre.svg\\\" color=\\\"inverted\\\">",
+                "collection_number": "20",
+                "icons": "A",
+                "illustration": "./img/Taboo2/OutTheDoor.jpeg",
+                "illustration_pan_x": 134.0,
+                "illustration_pan_y": 240.0,
+                "illustration_scale": 1.27,
+                "illustrator": "Illus. Anders Finér",
+                "level": "0",
+                "text": "Mutated.\nAfter Out the Door is committed to a skill test, the performing investigator gains<br>2 resources. If this skill test fails, that investigator loses 2 resources.",
+                "traits": "Gambit.",
+                "type": "skill"
+            },
+            "back": {
+                "type": "player"
+            }
+        },
+        {
+            "name": "Out the Door",
+            "id": "60373-t",
+            "front": {
+                "name": "Out the Door",
+                "copyright": "© 2026 FFG",
+                "classes": [
+                    "rogue"
+                ],
+                "collection_icon": "<image src=\\\"./icons/andre.svg\\\" color=\\\"inverted\\\">",
+                "collection_number": "23",
+                "icons": "A",
+                "illustration": "./img/Taboo2/OutTheDoor.jpeg",
+                "illustration_pan_x": 134.0,
+                "illustration_pan_y": 240.0,
+                "illustration_scale": 1.27,
+                "illustrator": "Illus. Anders Finér",
+                "level": "1",
+                "text": "Mutated.\nAfter Out the Door is committed to a skill test, the performing investigator gains<br>4 resources. If this skill test fails, that investigator loses 4 resources.",
+                "traits": "Gambit.",
+                "type": "skill"
+            },
+            "back": {
+                "type": "player"
+            }
+        },
+        {
+            "name": "Glassing",
+            "id": "60563-t",
+            "amount": 2,
+            "front": {
+                "copyright": "© 2026 FFG",
+                "classes": [
+                    "survivor"
+                ],
+                "collection_icon": "<image color=\"inverted\" src=\"./icons/miguel.svg\">",
+                "collection_number": "13",
+                "cost": "2",
+                "icons": "IAQ",
+                "illustration": "./img/Taboo2/Glassing.png",
+                "illustration_pan_x": 27.0,
+                "illustration_pan_y": 10.0,
+                "illustration_scale": 1.33,
+                "illustrator": "Illus. Rob Laskey",
+                "level": "0",
+                "text": "Mutated.\nAttach to your location. Limit 1 <t>Trap</t> per location.\n<reaction> After an enemy enters attached location, exhaust Glassing: <b>Investigate</b> (<intellect> or <agility>). Investigate attached location. You get +1 skill value for this investigation. If you succeed, you may discard Glassing to discover 1<br>additional clue at this location. (<i>You may trigger this ability from any location.</i>)",
+                "traits": "Insight. Trap.",
+                "type": "event"
+            },
+            "back": {
+                "type": "player"
+            }
+        },
+        {
+            "name": "Chosen of Zburamoarte",
+            "id": "13093a-t",
+            "front": {
+                "name": "Chosen of Zburamoarte",
+                "copyright": "© 2026 FFG",
+                "classes": [
+                    "reward"
+                ],
+                "collection_icon": "<image src=\"./icons/cob.svg\" color=\"inverted\">",
+                "collection_number": "93a",
+                "collection_total": "34/34",
+                "illustration": "./img/Taboo2/ChosenF.jpeg",
+                "illustration_pan_x": 109.0,
+                "illustration_pan_y": 268.0,
+                "illustration_scale": 1.2,
+                "illustrator": "Illus. Eli Ring",
+                "level": "0",
+                "name_unique": "<unique>",
+                "subtitle": "Fighting the Hunger",
+                "text": "Mutated. Permanent. Reward. Chosen of Zburamoarte begins the game <i>(Fighting the Hunger)</i> side faceup.\n<for> When the game begins: Add 5 <blood> tokens to the chaos bag for the duration of the game.\nEach investigator treats each <blood> token revealed during a skill test as \"--2. Reveal another token. After this test resolves, flip the Chosen of Zburamoarte asset to its <i>(Compelled to Feed)</i> side and seal this token on its owner.\"",
+                "traits": "<size 61>Condition. Blight.",
+                "type": "asset"
+            },
+            "back": {
+                "copyright": "© 2026 FFG",
+                "classes": [
+                    "reward"
+                ],
+                "collection_icon": "<image src=\"./icons/cob.svg\" color=\"inverted\">",
+                "collection_number": "93b",
+                "collection_total": "34/34",
+                "illustration": "./img/Taboo2/ChosenF.jpeg",
+                "illustration_pan_x": 109.0,
+                "illustration_pan_y": 268.0,
+                "illustration_scale": 1.2,
+                "illustrator": "Illus. Eli Ring",
+                "name_unique": "<unique>",
+                "subtitle": "Compelled to Feed",
+                "text": "Mutated. Permanent. Reward.\nYou get +1 <combat>, and +1 <Agility>.\nEach investigator treats each <blood> token revealed during a skill test as \"--2. Reveal another token. After this test resolves, seal this token on the owner of Chosen of Zburamoarte.\"\n<free> Exhaust this card and release 1 <blood> token sealed on you: Deal<br>1 damage to an enemy at your location and heal 1 damage. If there are no <blood> tokens sealed on you, flip this card.",
+                "traits": "<size 61>Condition. Blight.",
+                "type": "asset"
+            },
+            "encounter_set": "4bb9ffa5-62a7-498b-b897-ad9c77d3453d"
+        },
+        {
+            "name": "Scrape By",
+            "id": "12082-t",
+            "amount": 2,
+            "front": {
+                "copyright": "© 2026 FFG",
+                "classes": [
+                    "survivor"
+                ],
+                "collection_icon": "<image color=\"inverted\" src=\"./icons/core_2026.svg\">",
+                "collection_number": "82",
+                "cost": "1",
+                "icons": "Q",
+                "illustration": "./img/Taboo2/Scrape_by.png",
+                "illustrator": "Illus. Stanislav Dikolenko",
+                "level": "1",
+                "text": "Chained (+2 experience).\nFast. Play when you would fail a skill test during which a non-<auto_fail> token was revealed.\nYou succeed at that skill test by 0 instead. If a token with a symbol was revealed during that skill test, take 1 horror.",
+                "traits": "Fortune.",
+                "type": "event"
+            },
+            "back": {
+                "type": "player"
+            }
+        }
+    ],
+    "encounter_sets": [
+        {
+            "name": "Blood money",
+            "id": "4bb9ffa5-62a7-498b-b897-ad9c77d3453d",
+            "code": null,
+            "icon": "./icons/blood_money.svg",
+            "meta": {
+                "tts": {}
+            },
+            "cards": [],
+            "order": 1
+        }
+    ]
+}

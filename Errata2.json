@@ -1,6 +1,7 @@
 {
     "name": "Errata2",
     "id": "1dd2d9c8-40be-4db6-94f2-abef12436c60",
+    "version": 1,
     "code": "ERR2",
     "icon": "",
     "meta": {
@@ -78,9 +79,7 @@
                 "collection_number": "82",
                 "cost": "1",
                 "icons": "Q",
-                "illustration": "./img/AHC100_SpoilerCards_ScrapeBy.jpg",
-                "illustration_pan_y": 15.0,
-                "illustration_scale": 2.26,
+                "illustration": "./img/Taboo2/Scrape_by.png",
                 "illustrator": "Illus. Stanislav Dikolenko",
                 "level": "1",
                 "text": "Fast. Play when you would fail a skill test during which a non-<auto_fail> token was revealed.\nYou succeed at that skill test by 0 instead. If a token with a symbol was revealed during that skill test, take 1 horror.",
@@ -120,7 +119,7 @@
         },
         {
             "name": "Glassing",
-            "id": "befdfbec-335a-4904-bdb7-1750978d22f2",
+            "id": "60563",
             "amount": 2,
             "front": {
                 "copyright": "© 2026 FFG",
@@ -131,8 +130,10 @@
                 "collection_number": "13",
                 "cost": "2",
                 "icons": "IAQ",
-                "illustration": "./img/60563.png",
-                "illustration_scale": 2.55,
+                "illustration": "./img/Taboo2/Glassing.png",
+                "illustration_pan_x": 24.0,
+                "illustration_pan_y": 5.0,
+                "illustration_scale": 1.33,
                 "illustrator": "Illus. Rob Laskey",
                 "level": "0",
                 "text": "Fast. Attach to your location. Limit 1 <t>Trap</t> per<br>location.\n<reaction> After an enemy enters attached location, exhaust Glassing: <b>Investigate</b> (<intellect> or <agility>). Investigate attached location. You get +1 skill value for this investigation. If you succeed, you may discard Glassing to discover 1 additional clue at this location. (<i>You may trigger this ability from any location.</i>)",
@@ -145,7 +146,7 @@
         },
         {
             "name": "Lie in Wait",
-            "id": "c88308ad-4c62-4b44-861f-2838d82d6476",
+            "id": "60566",
             "amount": 2,
             "front": {
                 "copyright": "© 2026 FFG",
@@ -171,7 +172,7 @@
         },
         {
             "name": "Decoy Trap",
-            "id": "6b1811aa-2f5b-420f-ab66-990faa5a7c68",
+            "id": "60562",
             "amount": 2,
             "front": {
                 "copyright": "© 2026 FFG",
@@ -193,9 +194,196 @@
             "back": {
                 "type": "player"
             }
+        },
+        {
+            "name": "Chosen of Zburamoarte",
+            "id": "13093a",
+            "front": {
+                "name": "Chosen of Zburamoarte",
+                "copyright": "© 2026 FFG",
+                "classes": [
+                    "reward"
+                ],
+                "collection_icon": "<image src=\"./icons/cob.svg\" color=\"inverted\">",
+                "collection_number": "93a",
+                "collection_total": "34/34",
+                "illustration": "./img/Taboo2/ChosenF.jpeg",
+                "illustration_pan_x": 109.0,
+                "illustration_pan_y": 268.0,
+                "illustration_scale": 1.2,
+                "illustrator": "Illus. Eli Ring",
+                "level": "0",
+                "name_unique": "<unique>",
+                "subtitle": "Fighting the Hunger",
+                "text": "Permanent. Reward. Chosen of Zburamoarte begins the game <i>(Fighting the Hunger)</i> side faceup.\n<for> When the game begins: Add 5 <blood> tokens to the chaos bag for the duration of the game.\nEach investigator treats each <blood> token revealed during a skill test as \"--1. Reveal another token. After this test resolves, flip the Chosen of Zburamoarte asset to its <i>(Compelled to Feed)</i> side and seal this token on its owner.\"",
+                "traits": "<size 61>Condition. Blight.",
+                "type": "asset"
+            },
+            "back": {
+                "copyright": "© 2026 FFG",
+                "classes": [
+                    "reward"
+                ],
+                "collection_icon": "<image src=\"./icons/cob.svg\" color=\"inverted\">",
+                "collection_number": "93b",
+                "collection_total": "34/34",
+                "illustration": "./img/Taboo2/ChosenF.jpeg",
+                "illustration_pan_x": 109.0,
+                "illustration_pan_y": 268.0,
+                "illustration_scale": 1.2,
+                "illustrator": "Illus. Eli Ring",
+                "name_unique": "<unique>",
+                "subtitle": "Compelled to Feed",
+                "text": "Permanent. Reward.\nYou get +1 <combat>, and +1 <Agility>.\nEach investigator treats each <blood> token revealed during a skill test as \"--1. Reveal another token. After this test resolves, seal this token on the owner of Chosen of Zburamoarte.\"\n<free> Exhaust this card and release 1 <blood> token sealed on you: Deal<br>1 damage to an enemy at your location and heal 1 damage. If there are no <blood> tokens sealed on you, flip this card.",
+                "traits": "Condition. Blight.",
+                "type": "asset"
+            },
+            "encounter_set": "9f8c4181-cec6-4635-900b-6f9e80d9590b"
+        },
+        {
+            "name": "Hidden Shelter",
+            "id": "60565",
+            "front": {
+                "name": "Hidden Shelter",
+                "copyright": "© 2026 FFG",
+                "classes": [
+                    "survivor"
+                ],
+                "collection_icon": "<image color=\"inverted\" src=\"./icons/miguel.svg\">",
+                "collection_number": "15",
+                "cost": "1",
+                "illustration": "./img/Taboo2/HiddenShelter.png",
+                "illustration_pan_x": -107.0,
+                "illustration_pan_y": -41.0,
+                "illustration_scale": 1.1,
+                "illustrator": "Illus. Pixoloid Studios",
+                "level": "0",
+                "text": "Attach to your location. Limit 1 per location.\n<for> When the round ends, each investigator at this location may choose one of the following: Draw 1 card, gain 1 resource, heal 1 damage, or heal 1 horror.\n<for>  After an enemy enters this location: Discard Hidden Shelter.",
+                "traits": "Supply. Trick.",
+                "type": "event"
+            },
+            "back": {
+                "type": "player"
+            }
+        },
+        {
+            "name": "Zburamoarte's Lair",
+            "id": "13051",
+            "front": {
+                "name": "Zburamoarte's Lair",
+                "copyright": "© 2026 FFG",
+                "clues": "1<per>",
+                "collection_icon": "<image src=\\\"./icons/cob.svg\\\" color=\\\"inverted\\\">",
+                "collection_number": "51",
+                "collection_total": "21/46",
+                "connection": "diamond",
+                "connections": [
+                    "cross"
+                ],
+                "illustrator": "Illus. Walter Brocca",
+                "shroud": "3",
+                "text": "<for>When Zburamoarte's Lair is revealed: Spawn the set-aside Zburamoarte enemy here. Add 2 <blood> tokens to the chaos bag.\n<Action> Investigators at this location spend 1<per_large> clues,<br>as a group: <b>Fight</b> (<combat>). You attack Zburamoarte. This attack is automatically successful and deals<br>+1 damage.",
+                "traits": "Cave. Lair.",
+                "type": "location"
+            },
+            "back": {
+                "name": "Descending Tunnel",
+                "copyright": "© 2026 FFG",
+                "flavor_text": "Unlike the rest of the cave, this tunnel slowly<br>descends into the darkness. You can hear water dripping from somewhere ahead.",
+                "illustrator": "Illus. Walter Brocca",
+                "traits": "Cave. Central.",
+                "type": "location_back"
+            },
+            "encounter_set": "3731ed45-31c6-48ff-92b9-3ec54777c2b7"
+        },
+        {
+            "name": "Daniela Reyes",
+            "id": "12001",
+            "front": {
+                "name": "<unique>Daniela Reyes",
+                "copyright": "                     © 2026 FFG",
+                "agility": "2",
+                "classes": [
+                    "guardian"
+                ],
+                "collection_icon": "<image color=\"inverted\" src=\"./icons/core_2026.svg\">",
+                "collection_number": "1",
+                "combat": "5",
+                "flavor_text": "\"Those creatures are definitely gonna know what hit 'em.\"",
+                "health": "9",
+                "illustration": "./img/Taboo2/Dn.jpg",
+                "illustration_pan_x": -9.0,
+                "illustration_pan_y": 191.0,
+                "illustration_scale": 1.2,
+                "illustration_shape": "./img/Taboo2/DMask.png",
+                "illustrator": "Illus. Aleksander Karcz",
+                "intellect": "2",
+                "name_unique": "<unique>",
+                "sanity": "5",
+                "subtitle": "The Mechanic",
+                "text": "<reaction> After an enemy attacks an investigator at your location: Fight that enemy (<i>using either a basic fight action or a <b>Fight</b> ability on a card</i>). (Limit once per round.)\n<elder_sign> effect: +1. You may deal<br>1 damage to an enemy at your location.",
+                "traits": "Warden. Worker.",
+                "type": "investigator"
+            },
+            "back": {
+                "entries": [
+                    [
+                        "<size 60><b>Deck Size:</b>",
+                        "<size 60>30."
+                    ],
+                    [
+                        "<size 60><b>Deckbuilding Options:</b>",
+                        "<size 60>Guardian cards (<guardian>) level 0--5, Survivor cards (<survivor>) level 0--2, Neutral cards<br>level 0-5."
+                    ],
+                    [
+                        "<size 60><b>Deckbuilding Requirements</b> (do not count<br>toward deck size):",
+                        "<size 60>Daniela's Wrench, In Harm's Way, 1 random basic weakness."
+                    ]
+                ],
+                "flavor_text": "Daniela worked hard to make a name for herself as a mechanic. She'd only just paid off her new garage when Arkham was devastated by a cataclysmic flood, sending her business quite literally underwater. Rather than mope, she rolled up her sleeves, like always, and got back to work. Now she works an extra shift tuning up engines at the new meat-packing factories. But she's started to hear talk about strange things going on in the waterfront district: locals gone missing; corpses drained of blood; and rumors of a shadowy figure that stalks the alleys at night. Daniela knows better than to dismiss these strange happenings as mere circumstance. Whatever it is, she intends to be ready. ",
+                "illustration_pan_x": -82.0,
+                "illustration_pan_y": 24.0,
+                "illustration_rotation": "-5",
+                "illustration_scale": 0.85,
+                "text": "<size 60><b>Deck Size:</b> <size 60>30.\n<size 60><b>Deckbuilding Options:</b> <size 60>Guardian cards (<guardian>) level 0--5, Survivor cards (<survivor>) level 0--2, Neutral cards<br>level 0-5.\n<size 60><b>Deckbuilding Requirements</b> (do not count<br>toward deck size): <size 60>Daniela's Wrench, In Harm's Way, 1 random basic weakness.",
+                "type": "investigator_back"
+            }
         }
     ],
-    "encounter_sets": [],
+    "encounter_sets": [
+        {
+            "name": "New Horizons",
+            "id": "3731ed45-31c6-48ff-92b9-3ec54777c2b7",
+            "icon": "./icons/new_horizons2.svg",
+            "meta": {
+                "tts": {}
+            },
+            "cards": [],
+            "order": 1
+        },
+        {
+            "name": "Blood money",
+            "id": "9f8c4181-cec6-4635-900b-6f9e80d9590b",
+            "icon": "./icons/blood_money.svg",
+            "meta": {
+                "location_active_layout": "46f6455c-c689-4f13-911e-0f4143227d34",
+                "location_layouts": [
+                    {
+                        "name": "Layout 1",
+                        "id": "46f6455c-c689-4f13-911e-0f4143227d34",
+                        "fixed_length_arrows": false,
+                        "hide_mode": false,
+                        "nodes": {},
+                        "show_arrows": true,
+                        "snap_enabled": false
+                    }
+                ],
+                "tts": {}
+            },
+            "cards": [],
+            "order": 2
+        }
+    ],
     "export_profiles": [
         {
             "name": "Default",
