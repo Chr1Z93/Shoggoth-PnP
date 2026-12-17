@@ -258,7 +258,7 @@
                 "illustration_scale": 1.1,
                 "illustrator": "Illus. Pixoloid Studios",
                 "level": "0",
-                "text": "Attach to your location. Limit 1 per location.\n<for> When the round ends, each investigator at this location may choose one of the following: Draw 1 card, gain 1 resource, heal 1 damage, or heal 1 horror.\n<for>  After an enemy enters this location: Discard Hidden Shelter.",
+                "text": "Attach to your location. Limit 1 per location.\n<for> When the round ends, each investigator at this location may choose one of the following: Draw 1 card, gain 1 resource, heal 1 damage, or heal 1 horror.\n<for> After an enemy enters this location: Discard Hidden Shelter.",
                 "traits": "Supply. Trick.",
                 "type": "event"
             },
@@ -321,7 +321,7 @@
                 "name_unique": "<unique>",
                 "sanity": "5",
                 "subtitle": "The Mechanic",
-                "text": "<reaction> After an enemy attacks an investigator at your location: Fight that enemy (<i>using either a basic fight action or a <b>Fight</b> ability on a card</i>). (Limit once per round.)\n<elder_sign> effect: +1. You may deal<br>1 damage to an enemy at your location.",
+                "text": "<reaction> After an enemy attacks an investigator at your location: Fight that enemy (<i>using either a basic fight action or a <b>Fight</b> ability on a card</i>). (Limit once per round.)\n<elder_sign> effect: +1. You may deal 1 damage to an enemy at your location.",
                 "traits": "Warden. Worker.",
                 "type": "investigator"
             },

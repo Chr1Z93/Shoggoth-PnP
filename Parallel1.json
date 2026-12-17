@@ -1,6 +1,7 @@
 {
     "name": "Parallel1",
     "id": "f23dde82-9abb-48a3-868c-8e0d7033fdea",
+    "version": 1,
     "code": "PP1",
     "icon": "",
     "meta": {
@@ -2105,7 +2106,7 @@
             "back": {
                 "name": "Catastrophic Ruin",
                 "index": "2b",
-                "text": "<blockquote>The constant hissing echoes throughout the ruin. Snakes and serpentine humanoids close in on you, fangs beared and blades raised. Delving into these ruins has proved too dangerous to continue. You throw what few objects you had recovered at your pursuers, and then turn to flee back the way you came. At least, you think it was the way you came...</blockquote>\nEach investigator who has not been eliminated is defeated and suffers 1 physical trauma.",
+                "text": "::: blockquote\nThe constant hissing echoes throughout the ruin. Snakes and serpentine humanoids close in on you, fangs beared and blades raised. Delving into these ruins has proved too dangerous to continue. You throw what few objects you had recovered at your pursuers, and then turn to flee back the way you came. At least, you think it was the way you came...\n:::\nEach investigator who has not been eliminated is defeated and suffers 1 physical trauma.",
                 "type": "agenda_back"
             },
             "encounter_set": "217ea032-41fb-40ee-94e2-e25d8c590897"
@@ -2169,7 +2170,7 @@
             "back": {
                 "name": "Escape at Last",
                 "index": "2b",
-                "text": "<blockquote>At long last, you have found your way back to the entrance of the tomb and have left the creatures in the darkness behind you.</blockquote>\n<b>(→R1)</b>",
+                "text": "::: blockquote\nAt long last, you have found your way back to the entrance of the tomb and have left the creatures in the darkness behind you.\n:::\n<b>(→R1)</b>",
                 "type": "act_back"
             },
             "encounter_set": "217ea032-41fb-40ee-94e2-e25d8c590897"
@@ -3264,7 +3265,7 @@
             },
             "back": {
                 "name": "Final Bow",
-                "text": "<blockquote>The soloist crumples before you, collapsing to the floor in a puff of acrid, black smoke and glowing embers, reeking of rosin. Your skin burns and your eyes water, forcing you to turn away. Coughing and waving your arms to clear the air, the smoke eventually dissipates. The soloist is nowhere to be seen. The theatre is quiet once again, as is your mind. Whatever unresolved business this stage held seems to be finished now. You turn and head back to the lobby, ready to put the Ward Theatre behind you for good.</blockquote>\n(→<b>R1</b>)",
+                "text": "::: blockquote\nThe soloist crumples before you, collapsing to the floor in a puff of acrid, black smoke and glowing embers, reeking of rosin. Your skin burns and your eyes water, forcing you to turn away. Coughing and waving your arms to clear the air, the smoke eventually dissipates. The soloist is nowhere to be seen. The theatre is quiet once again, as is your mind. Whatever unresolved business this stage held seems to be finished now. You turn and head back to the lobby, ready to put the Ward Theatre behind you for good.\n:::\n(→<b>R1</b>)",
                 "type": "act_back"
             },
             "encounter_set": "b9e82a4e-8c75-4aee-b190-a85f565c3c5e"

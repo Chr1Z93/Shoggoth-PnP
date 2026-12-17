@@ -1,6 +1,7 @@
 {
     "name": "Errata1",
     "id": "1dd2d9c8-40be-4db6-94f2-abef12436c60",
+    "version": 1,
     "code": "ERR1",
     "icon": "",
     "meta": {
@@ -421,7 +422,7 @@
                 "illustrator": "Illus. Matthew Cowdery",
                 "name_unique": "<unique>",
                 "subtitle": "Deep in Slumber",
-                "text": "<name> is slumbering. She cannot attack or engage, and is immune to investigator actions and player card effects.\n<for> At the end of the investigation phase, if an investigator is in Lair of Hydra and <name> is ready: Place 1 doom on her.\n<center><action>: Test <willpower> (4). If you succeed, either exhaust <name> or remove 1 doom from her. If you fail by 3 or more, place 1 doom on her.",
+                "text": "<name> is slumbering. She cannot attack or engage, and is immune to investigator actions and player card effects.\n<for> At the end of the investigation phase, if an investigator is in Lair of Hydra and <name> is ready: Place 1 doom on her.\n::: center\n<action>: Test <willpower> (4). If you succeed, either exhaust <name> or remove 1 doom from her. If you fail by 3 or more, place 1 doom on her.",
                 "traits": "Ancient One. Elite.",
                 "type": "enemy"
             },
@@ -446,7 +447,7 @@
                 "illustrator": "Illus. Stanislav Dikolenko",
                 "name_unique": "<unique>",
                 "subtitle": "Deep in Slumber",
-                "text": "<name> is slumbering. He cannot attack or engage, and is immune to investigator actions and player card effects.\n<for> At the end of the investigation phase, if an investigator is in Lair of Dagon and <name> is ready: Place 1 doom on him.\n<center><action>: Test <willpower> (4). If you succeed, either exhaust <name> or remove 1 doom from him. If you fail by 3 or more, place 1 doom on him.",
+                "text": "<name> is slumbering. He cannot attack or engage, and is immune to investigator actions and player card effects.\n<for> At the end of the investigation phase, if an investigator is in Lair of Dagon and <name> is ready: Place 1 doom on him.\n::: center\n<action>: Test <willpower> (4). If you succeed, either exhaust <name> or remove 1 doom from him. If you fail by 3 or more, place 1 doom on him.",
                 "traits": "Ancient One. Elite.",
                 "type": "enemy"
             },
