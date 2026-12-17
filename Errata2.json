@@ -30,7 +30,7 @@
                 "level": "2",
                 "text": "Limit 1 per investigator. Uses (3 supplies). If there are no supplies on <name>, discard it.\n<reaction> After you engage an enemy, spend 1 supply and exhaust <name>: Add a level 0-2 event in your discard pile to your hand.",
                 "traits": "Talent.",
-                "type": "asset"
+                "type": "chapter_2/asset"
             },
             "back": {
                 "type": "player"
@@ -60,7 +60,7 @@
                 ],
                 "text": "<action>: <b>Fight</b> (<combat>). You get +1<combat> for this attack. If you succeed and the attacked enemy is the only enemy engaged with you, you may exhaust Machete to deal +1 damage for this attack.",
                 "traits": "Item. Weapon. Melee.",
-                "type": "asset"
+                "type": "chapter_2/asset"
             },
             "back": {
                 "type": "player"
@@ -84,7 +84,7 @@
                 "level": "1",
                 "text": "Fast. Play when you would fail a skill test during which a non-<auto_fail> token was revealed.\nYou succeed at that skill test by 0 instead. If a token with a symbol was revealed during that skill test, take 1 horror.",
                 "traits": "Fortune.",
-                "type": "event"
+                "type": "chapter_2/event"
             },
             "back": {
                 "type": "player"
@@ -111,7 +111,7 @@
                 "level": "3",
                 "text": "Starting. <i>(You may begin the game with 1 copy of a starting card in your opening hand.)</i>\n<free>Spend 1 resource: You get +1 <combat> for this skill test (+2 <combat> instead if this is an attack or evasion).\n<free> Spend 1 resource: You get +1 <agility> for this skill test (+2 <agility> instead if this is an attack or evasion).",
                 "traits": "Talent.",
-                "type": "asset"
+                "type": "chapter_2/asset"
             },
             "back": {
                 "type": "player"
@@ -138,7 +138,7 @@
                 "level": "0",
                 "text": "Fast. Attach to your location. Limit 1 <t>Trap</t> per<br>location.\n<reaction> After an enemy enters attached location, exhaust Glassing: <b>Investigate</b> (<intellect> or <agility>). Investigate attached location. You get +1 skill value for this investigation. If you succeed, you may discard Glassing to discover 1 additional clue at this location. (<i>You may trigger this ability from any location.</i>)",
                 "traits": "Insight. Trap.",
-                "type": "event"
+                "type": "chapter_2/event"
             },
             "back": {
                 "type": "player"
@@ -164,7 +164,7 @@
                 "level": "0",
                 "text": "Fast. Attach to your location. Limit 1 <t>Trap</t> per location. \n<reaction> After an enemy enters this location, exhaust Lie in Wait: <b>Fight</b> (<combat> or <agility>). Fight that enemy. You get +1 skill value for this attack. If you succeed, you may discard Lie in Wait for this attack to deal +1 damage. (<i>You may trigger this ability from any location.</i>)",
                 "traits": "Tactic. Trap.",
-                "type": "event"
+                "type": "chapter_2/event"
             },
             "back": {
                 "type": "player"
@@ -189,7 +189,7 @@
                 "level": "0",
                 "text": "Fast. Attach to your location. Limit 1 <t>Trap</t> per location.\n<reaction> After an enemy enters attached location, exhaust Decoy Trap: <b>Evade</b> (<intellect> or <agility>). Evade that enemy. You get +1 skill value for this evasion. If this test succeeds, you may discard Decoy Trap to move to this location. (<i>You may trigger this ability from any location.</i>)",
                 "traits": "Trap. Trick.",
-                "type": "event"
+                "type": "chapter_2/event"
             },
             "back": {
                 "type": "player"
@@ -217,7 +217,7 @@
                 "subtitle": "Fighting the Hunger",
                 "text": "Permanent. Reward. Chosen of Zburamoarte begins the game <i>(Fighting the Hunger)</i> side faceup.\n<for> When the game begins: Add 5 <blood> tokens to the chaos bag for the duration of the game.\nEach investigator treats each <blood> token revealed during a skill test as \"--1. Reveal another token. After this test resolves, flip the Chosen of Zburamoarte asset to its <i>(Compelled to Feed)</i> side and seal this token on its owner.\"",
                 "traits": "<size 61>Condition. Blight.",
-                "type": "asset"
+                "type": "chapter_2/asset"
             },
             "back": {
                 "copyright": "© 2026 FFG",
@@ -236,7 +236,7 @@
                 "subtitle": "Compelled to Feed",
                 "text": "Permanent. Reward.\nYou get +1 <combat>, and +1 <Agility>.\nEach investigator treats each <blood> token revealed during a skill test as \"--1. Reveal another token. After this test resolves, seal this token on the owner of Chosen of Zburamoarte.\"\n<free> Exhaust this card and release 1 <blood> token sealed on you: Deal<br>1 damage to an enemy at your location and heal 1 damage. If there are no <blood> tokens sealed on you, flip this card.",
                 "traits": "Condition. Blight.",
-                "type": "asset"
+                "type": "chapter_2/asset"
             },
             "encounter_set": "9f8c4181-cec6-4635-900b-6f9e80d9590b"
         },
@@ -260,7 +260,7 @@
                 "level": "0",
                 "text": "Attach to your location. Limit 1 per location.\n<for> When the round ends, each investigator at this location may choose one of the following: Draw 1 card, gain 1 resource, heal 1 damage, or heal 1 horror.\n<for> After an enemy enters this location: Discard Hidden Shelter.",
                 "traits": "Supply. Trick.",
-                "type": "event"
+                "type": "chapter_2/event"
             },
             "back": {
                 "type": "player"
@@ -329,15 +329,15 @@
                 "entries": [
                     [
                         "<size 60><b>Deck Size:</b>",
-                        "<size 60>30."
+                        "30."
                     ],
                     [
                         "<size 60><b>Deckbuilding Options:</b>",
-                        "<size 60>Guardian cards (<guardian>) level 0--5, Survivor cards (<survivor>) level 0--2, Neutral cards<br>level 0-5."
+                        "Guardian cards (<guardian>) level 0--5, Survivor cards (<survivor>) level 0--2, Neutral cards<br>level 0--5."
                     ],
                     [
                         "<size 60><b>Deckbuilding Requirements</b> (do not count<br>toward deck size):",
-                        "<size 60>Daniela's Wrench, In Harm's Way, 1 random basic weakness."
+                        "Daniela's Wrench, In Harm's Way, 1 random basic weakness."
                     ]
                 ],
                 "flavor_text": "Daniela worked hard to make a name for herself as a mechanic. She'd only just paid off her new garage when Arkham was devastated by a cataclysmic flood, sending her business quite literally underwater. Rather than mope, she rolled up her sleeves, like always, and got back to work. Now she works an extra shift tuning up engines at the new meat-packing factories. But she's started to hear talk about strange things going on in the waterfront district: locals gone missing; corpses drained of blood; and rumors of a shadowy figure that stalks the alleys at night. Daniela knows better than to dismiss these strange happenings as mere circumstance. Whatever it is, she intends to be ready. ",
@@ -345,7 +345,7 @@
                 "illustration_pan_y": 24.0,
                 "illustration_rotation": "-5",
                 "illustration_scale": 0.85,
-                "text": "<size 60><b>Deck Size:</b> <size 60>30.\n<size 60><b>Deckbuilding Options:</b> <size 60>Guardian cards (<guardian>) level 0--5, Survivor cards (<survivor>) level 0--2, Neutral cards<br>level 0-5.\n<size 60><b>Deckbuilding Requirements</b> (do not count<br>toward deck size): <size 60>Daniela's Wrench, In Harm's Way, 1 random basic weakness.",
+                "text": "<size 60><b>Deck Size:</b> 30.\n<size 60><b>Deckbuilding Options:</b> Guardian cards (<guardian>) level 0--5, Survivor cards (<survivor>) level 0--2, Neutral cards<br>level 0--5.\n<size 60><b>Deckbuilding Requirements</b> (do not count<br>toward deck size): Daniela's Wrench, In Harm's Way, 1 random basic weakness.",
                 "type": "investigator_back"
             }
         }
