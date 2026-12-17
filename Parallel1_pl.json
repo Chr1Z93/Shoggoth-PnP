@@ -1,5 +1,6 @@
 {
     "id": "678a6ea4-3202-4350-aeb1-ec1724725f95",
+    "version": 1,
     "cards": {
         "02001-p": {
             "name": "Zoey Samaras (Równoległa)",
@@ -1178,7 +1179,7 @@
             },
             "back": {
                 "name": "Zaświaty",
-                "text": "<b>Wymuszony</b> – Po jednym na raz, wybierz każdego ducha nie-osłabienie dołączonego do Zaświatów<br>i odkryj losowy żeton z worka chaosu. Jeśli jest to... \n- ...żeton <elder_sign>: możesz wyleczyć 1 punkt przerażenia lub dołączyć kartę z wierzchu talii duchów do Zaświatów, jako ducha. (<i>Nie odkrywaj żetonów chaosu dla duchów dołączonych po rozpatrzeniu tego efektu</i>).\n- ...żeton <auto_fail>: odrzuć tego ducha. Otrzymujesz 1 bezpośrednie obrażenie lub punkt przerażenia.\n- ...żeton <skull>: odrzuć tego ducha. Wylecz 1 punkt przerażenia.\n- ...żeton <cultist>, <elder_thing>, <tablet> lub <curse>: musisz albo odrzucić tego ducha, albo otrzymujesz 1 bezpośrednie obrażenie.\n- ...dowolny inny żeton: odrzuć tego ducha. \nOdwróć tę kartę z powrotem na stronę atutu.\n<hr>\n<b>Przypomnienie</b>: <i>Duchy dołączone do Zaświatów znajdują się w grze, ale zachowują tylko swoje nazwy<br>i pola tekstowe. Duchy nie zajmują żadnej strefy i nie posiadają wytrzymałości ani poczytalności. Kiedy unikalny duch zostaje dołączony do Zaświatów, każdy inny atut, który dzieli tę samą nazwę i jest już w grze, zostaje odrzucony. Duchy są zawsze odrzucane na <b>spód</b> talii duchów.</i>"
+                "text": "<b>Wymuszony</b> – Po jednym na raz, wybierz każdego ducha nie-osłabienie dołączonego do Zaświatów<br>i odkryj losowy żeton z worka chaosu. Jeśli jest to... \n- ...żeton <elder_sign>: możesz wyleczyć 1 punkt przerażenia lub dołączyć kartę z wierzchu talii duchów do Zaświatów, jako ducha. (<i>Nie odkrywaj żetonów chaosu dla duchów dołączonych po rozpatrzeniu tego efektu</i>).\n- ...żeton <auto_fail>: odrzuć tego ducha. Otrzymujesz 1 bezpośrednie obrażenie lub punkt przerażenia.\n- ...żeton <skull>: odrzuć tego ducha. Wylecz 1 punkt przerażenia.\n- ...żeton <cultist>, <elder_thing>, <tablet> lub <curse>: musisz albo odrzucić tego ducha, albo otrzymujesz 1 bezpośrednie obrażenie.\n- ...dowolny inny żeton: odrzuć tego ducha. \nOdwróć tę kartę z powrotem na stronę atutu.\n::: hr\n<b>Przypomnienie</b>: <i>Duchy dołączone do Zaświatów znajdują się w grze, ale zachowują tylko swoje nazwy<br>i pola tekstowe. Duchy nie zajmują żadnej strefy i nie posiadają wytrzymałości ani poczytalności. Kiedy unikalny duch zostaje dołączony do Zaświatów, każdy inny atut, który dzieli tę samą nazwę i jest już w grze, zostaje odrzucony. Duchy są zawsze odrzucane na <b>spód</b> talii duchów.</i>"
             }
         },
         "90053": {
@@ -1264,7 +1265,7 @@
             },
             "back": {
                 "name": "Robi się późno...",
-                "text": "<blockquote>Zimny wiatr wieje z nawiedzonego wzgórza, mrożąc kości. Duchy stają się coraz bardziej niespokojne.</blockquote>\nUmieść 1 punkt przerażenia na karcie pomocy scenariusza na polu Duchowe zakłócenia. Jeśli na karcie pomocy scenariusza znajdują się 4 punkty przerażenia, każdy ocalały badacz zostaje pokonany i otrzymuje 1 punkt traumy psychicznej. <b>(→Z2)</b> \nW przeciwnym razie <i>(jeśli na karcie pomocy scenariusza znajduje się 3 lub mniej punktów przerażenia)</i> wykonaj następujące: \n- Umieszczaj wskazówki <i>(z puli żetonów)</i> na każdej lokalizacji, aż na każdej z nich będzie 1<per_large> wskazówek.\n- Odwróć każdą lokalizację na jej nie-[[Widmową]] stronę z wyjątkiem lokalizacji Jeana Devereux. \nOdwróć tę tajemnicę z powrotem. "
+                "text": "::: blockquote\nZimny wiatr wieje z nawiedzonego wzgórza, mrożąc kości. Duchy stają się coraz bardziej niespokojne.\n:::\nUmieść 1 punkt przerażenia na karcie pomocy scenariusza na polu Duchowe zakłócenia. Jeśli na karcie pomocy scenariusza znajdują się 4 punkty przerażenia, każdy ocalały badacz zostaje pokonany i otrzymuje 1 punkt traumy psychicznej. <b>(→Z2)</b> \nW przeciwnym razie <i>(jeśli na karcie pomocy scenariusza znajduje się 3 lub mniej punktów przerażenia)</i> wykonaj następujące: \n- Umieszczaj wskazówki <i>(z puli żetonów)</i> na każdej lokalizacji, aż na każdej z nich będzie 1<per_large> wskazówek.\n- Odwróć każdą lokalizację na jej nie-[[Widmową]] stronę z wyjątkiem lokalizacji Jeana Devereux. \nOdwróć tę tajemnicę z powrotem. "
             }
         },
         "90056": {
@@ -1275,7 +1276,7 @@
             },
             "back": {
                 "name": "Widmowa burza",
-                "text": "<b>Jeżeli ten akt postąpił dzięki zrealizowaniu celu:</b>\n<blockquote>„Poczekaj” – mówi Jean, próbując się uspokoić. Jego oczy uciekają w głąb czaszki i pada w twoje ramiona, drżąc. Energia duchowa wokół ciebie zdaje się uspokajać.</blockquote>\nZnajdź każdego Żarłocznego ducha w grze i umieść go w puli zwycięstwa. <b>(→Z1)</b> <hr><br><br><b>W przeciwnym razie:</b>\n<blockquote>„To zbyt wiele!” -- Jean krzyczy, przykładając dłonie do krwawiących uszu. Kakofoniczny krzyk rozbrzmiewa echem po smaganym wiatrem wzgórzu, gdy oboje uciekacie z miejsca zdarzenia. </blockquote>\nJim Culver otrzymuje 1 punkt traumy psychicznej za każdego Heretyka znajdującego się nadal w Zaświatach (minimum 1 punkt traumy psychicznej). Każdy inny ocalały badacz zostaje pokonany i otrzymuje 1 punkt traumy psychicznej. <b>(→Z2)</b> "
+                "text": "<b>Jeżeli ten akt postąpił dzięki zrealizowaniu celu:</b>\n::: blockquote\n„Poczekaj” – mówi Jean, próbując się uspokoić. Jego oczy uciekają w głąb czaszki i pada w twoje ramiona, drżąc. Energia duchowa wokół ciebie zdaje się uspokajać.\n:::\nZnajdź każdego Żarłocznego ducha w grze i umieść go w puli zwycięstwa. <b>(→Z1)</b>\n::: hr\n<br><br><b>W przeciwnym razie:</b>\n::: blockquote\n„To zbyt wiele!” -- Jean krzyczy, przykładając dłonie do krwawiących uszu. Kakofoniczny krzyk rozbrzmiewa echem po smaganym wiatrem wzgórzu, gdy oboje uciekacie z miejsca zdarzenia. \n:::\nJim Culver otrzymuje 1 punkt traumy psychicznej za każdego Heretyka znajdującego się nadal w Zaświatach (minimum 1 punkt traumy psychicznej). Każdy inny ocalały badacz zostaje pokonany i otrzymuje 1 punkt traumy psychicznej. <b>(→Z2)</b> "
             }
         },
         "90057a": {
@@ -1434,7 +1435,7 @@
             },
             "back": {
                 "name": "Katastrofalna ruina",
-                "text": "<blockquote>Ciągłe syczenie odbija się echem po ruinach. Węże i wężoludzie zbliżają się do ciebie z wyszczerzonymi kłami i uniesionymi ostrzami. Zagłębianie się w te ruiny okazało się zbyt niebezpieczne, aby kontynuować. Rzucasz w prześladowców kilka odzyskanych przedmiotów, a następnie odwracasz się i uciekasz drogą, którą przyszedłeś. Przynajmniej myślisz, że tędy przyszedłeś…</blockquote>\nKażdy badacz, który nie został wyeliminowany, zostaje pokonany i otrzymuje 1 punkt traumy fizycznej. "
+                "text": "::: blockquote\nCiągłe syczenie odbija się echem po ruinach. Węże i wężoludzie zbliżają się do ciebie z wyszczerzonymi kłami i uniesionymi ostrzami. Zagłębianie się w te ruiny okazało się zbyt niebezpieczne, aby kontynuować. Rzucasz w prześladowców kilka odzyskanych przedmiotów, a następnie odwracasz się i uciekasz drogą, którą przyszedłeś. Przynajmniej myślisz, że tędy przyszedłeś…\n:::\nKażdy badacz, który nie został wyeliminowany, zostaje pokonany i otrzymuje 1 punkt traumy fizycznej. "
             }
         },
         "90068": {
@@ -1446,7 +1447,7 @@
             },
             "back": {
                 "name": "Uwięzieni w grobowcach",
-                "text": "<blockquote>Ostrożnie wkraczasz do wewnętrznej komnaty, pomieszczenia zamkniętego na niezliczone wieki. Kiedy rozglądasz się po różnych oznaczeniach pokrywających podłogę i ściany, słyszysz za sobą zgrzyt kamienia o kamień. Odwracasz się i widzisz, jak tajne przejście się zamyka. Z hukiem zatrzaskuje się, pozostawiając na swoim miejscu jedynie nieoznakowaną ścianę. Jesteś uwięziony!</blockquote>\nPorusz każdego niebędącego w zwarciu [[Elitarnego]] wroga bezpośrednio do Wewnętrznej komnaty.\nWtasuj do talii eksploracji każdą z następujących kart: każdy odłożony na bok atut fabularny z cechą [[Starożytna]], odłożoną na bok kartę podstępu Mściwa przeszłość, każdą jednostronną lokalizację w grze oraz 1 kopię odłożonego na bok wroga Pomiot Yiga za każdy punkt zemsty w puli zwycięstwa.\nUmieść 1 <per_large> wskazówek na każdej odkrytej lokalizacji (do jej wartości wskazówek)."
+                "text": "::: blockquote\nOstrożnie wkraczasz do wewnętrznej komnaty, pomieszczenia zamkniętego na niezliczone wieki. Kiedy rozglądasz się po różnych oznaczeniach pokrywających podłogę i ściany, słyszysz za sobą zgrzyt kamienia o kamień. Odwracasz się i widzisz, jak tajne przejście się zamyka. Z hukiem zatrzaskuje się, pozostawiając na swoim miejscu jedynie nieoznakowaną ścianę. Jesteś uwięziony!\n:::\nPorusz każdego niebędącego w zwarciu [[Elitarnego]] wroga bezpośrednio do Wewnętrznej komnaty.\nWtasuj do talii eksploracji każdą z następujących kart: każdy odłożony na bok atut fabularny z cechą [[Starożytna]], odłożoną na bok kartę podstępu Mściwa przeszłość, każdą jednostronną lokalizację w grze oraz 1 kopię odłożonego na bok wroga Pomiot Yiga za każdy punkt zemsty w puli zwycięstwa.\nUmieść 1 <per_large> wskazówek na każdej odkrytej lokalizacji (do jej wartości wskazówek)."
             }
         },
         "90069": {
@@ -1457,7 +1458,7 @@
             },
             "back": {
                 "name": "Nareszcie ucieczka",
-                "text": "<blockquote>Nareszcie znalazłeś drogę powrotną do wejścia grobowca<br>i pozostawiłeś stworzenia w ciemności za tobą.</blockquote>\n<b>(→Z1)</b>"
+                "text": "::: blockquote\nNareszcie znalazłeś drogę powrotną do wejścia grobowca<br>i pozostawiłeś stworzenia w ciemności za tobą.\n:::\n<b>(→Z1)</b>"
             }
         },
         "90070": {
@@ -1714,7 +1715,7 @@
             "back": {
                 "name": "Tren Mgieł Carcosy",
                 "index": "1b",
-                "text": "<blockquote>Solista podąża twoim śladem, zawsze obecny i wciąż grający tę szaleńczą pieśń. Czujesz, jak nuty zakorzeniają się w twoim umyśle, grożąc, że wyrwą cię z teatru i przeniosą do innego świata – takiego, który, jak sądzisz, już kiedyś odwiedziłeś…</blockquote>\nUmieść 1 żeton zasobu na karcie pomocy scenariusza, jako takt. Następnie, jeśli jest tam 5 lub więcej taktów, każdy badacz zostaje pokonany i otrzymuje 1 punkt traumy psychicznej.\nW przeciwnym razie każdy badacz musi wykonać test <willpower> (3). Każdy badacz, którego test zakończy się porażką, otrzymuje 1 punkt przerażenia i odkłada na bok 1 kontrolowany przez siebie atut nie-osłabienie bez słowa kluczowego Trwały. Następnie wtasuj każdy atut odłożony na bok w wyniku tego efektu do talii rekwizytów. Jeśli test każdego badacza zakończy się porażką, usuń 1<per_large> obrażeń ze Złowrogiego solisty.\nUmieszczaj wskazówki na każdej odkrytej lokalizacji, do jej wartości wskazówek.\nWtasuj stos odrzuconych kart spotkań do talii spotkań. Przywróć tę tajemnicę do Tajemnicy 1a."
+                "text": "::: blockquote\nSolista podąża twoim śladem, zawsze obecny i wciąż grający tę szaleńczą pieśń. Czujesz, jak nuty zakorzeniają się w twoim umyśle, grożąc, że wyrwą cię z teatru i przeniosą do innego świata – takiego, który, jak sądzisz, już kiedyś odwiedziłeś…\n:::\nUmieść 1 żeton zasobu na karcie pomocy scenariusza, jako takt. Następnie, jeśli jest tam 5 lub więcej taktów, każdy badacz zostaje pokonany i otrzymuje 1 punkt traumy psychicznej.\nW przeciwnym razie każdy badacz musi wykonać test <willpower> (3). Każdy badacz, którego test zakończy się porażką, otrzymuje 1 punkt przerażenia i odkłada na bok 1 kontrolowany przez siebie atut nie-osłabienie bez słowa kluczowego Trwały. Następnie wtasuj każdy atut odłożony na bok w wyniku tego efektu do talii rekwizytów. Jeśli test każdego badacza zakończy się porażką, usuń 1<per_large> obrażeń ze Złowrogiego solisty.\nUmieszczaj wskazówki na każdej odkrytej lokalizacji, do jej wartości wskazówek.\nWtasuj stos odrzuconych kart spotkań do talii spotkań. Przywróć tę tajemnicę do Tajemnicy 1a."
             }
         },
         "90096": {
@@ -1726,7 +1727,7 @@
             },
             "back": {
                 "name": "Ostatni ukłon",
-                "text": "<blockquote>Solista osuwa się przed tobą i pada na podłogę w kłębie gryzącego, czarnego dymu i żarzących się iskier, cuchnąc kalafonią. Skóra cię piecze, a oczy łzawią, zmuszając cię do odwrócenia wzroku. Kaszlesz i machasz rękami, by rozwiać dym, aż w końcu ten się rozprasza. Po soliście nie ma ani śladu. W teatrze znów panuje cisza, podobnie jak w twoim umyśle. Jakiekolwiek niedokończone sprawy wiązały się z tą sceną, wydają się teraz zamknięte. Odwracasz się i wracasz do przedsionka, gotów na dobre zostawić Teatr Warda za sobą.</blockquote>\n<b>(→Z1)</b>"
+                "text": "::: blockquote\nSolista osuwa się przed tobą i pada na podłogę w kłębie gryzącego, czarnego dymu i żarzących się iskier, cuchnąc kalafonią. Skóra cię piecze, a oczy łzawią, zmuszając cię do odwrócenia wzroku. Kaszlesz i machasz rękami, by rozwiać dym, aż w końcu ten się rozprasza. Po soliście nie ma ani śladu. W teatrze znów panuje cisza, podobnie jak w twoim umyśle. Jakiekolwiek niedokończone sprawy wiązały się z tą sceną, wydają się teraz zamknięte. Odwracasz się i wracasz do przedsionka, gotów na dobre zostawić Teatr Warda za sobą.\n:::\n<b>(→Z1)</b>"
             }
         },
         "90097": {

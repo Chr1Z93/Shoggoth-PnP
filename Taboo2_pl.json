@@ -1,0 +1,253 @@
+{
+    "id": "d68499a3-e7e2-407f-8e43-f7b2aad4807e",
+    "version": 1,
+    "cards": {
+        "12082-t": {
+            "name": "O mały włos",
+            "amount": 2,
+            "front": {
+                "copyright": "© 2026 FFG",
+                "classes": [
+                    "survivor"
+                ],
+                "collection_icon": "<image color=\"inverted\" src=\"./icons/core_2026.svg\">",
+                "collection_number": "82",
+                "cost": "1",
+                "icons": "Q",
+                "illustration": "./img/Taboo2/Scrape_by.png",
+                "illustrator": "Illus. Stanislav Dikolenko",
+                "level": "1",
+                "text": "Spętana (+2 doświadczenia).\nSzybka. Zagraj, kiedy twój test umiejętności, podczas którego odkryty został żeton chaosu<br>inny niż <auto_fail>, miałby zakończyć się porażką.\nTen test zamiast tego kończy się sukcesem o 0. Jeśli podczas tego testu odkryty został żeton<br>z symbolem, otrzymujesz 1 punkt przerażenia.",
+                "traits": "Los.",
+                "type": "event"
+            },
+            "back": {
+                "type": "player"
+            }
+        },
+        "13093a-t": {
+            "name": "Wybraniec Zburamoarte",
+            "id": "13093a-t",
+            "front": {
+                "name": "Wybraniec Zburamoarte",
+                "copyright": "© 2026 FFG",
+                "classes": [
+                    "reward"
+                ],
+                "collection_icon": "<image src=\"./icons/cob.svg\" color=\"inverted\">",
+                "collection_number": "93a",
+                "collection_total": "34/34",
+                "illustration": "./img/Taboo2/ChosenF.jpeg",
+                "illustration_pan_x": 109.0,
+                "illustration_pan_y": 268.0,
+                "illustration_scale": 1.2,
+                "illustrator": "Illus. Eli Ring",
+                "level": "0",
+                "name_unique": "<unique>",
+                "subtitle": "Walczy z głodem",
+                "text": "Zmutowana. Trwały. Nagroda. Wybraniec Zburamoarte rozpoczyna grę stroną <i>(Walczy z głodem)</i> do góry.\n<b>Wymuszony</b> – Początek gry: na czas gry dodaj 5 żetonów <blood><br>do worka chaosu.\nKażdy badacz traktuje każdy żeton <blood> wylosowany podczas testu jako „–2. Odkryj kolejny żeton. Po rozpatrzeniu tego testu odwróć atut Wybraniec Zburamoarte na jego stronę <i>(Zmuszony się pożywić)</i> i zapieczętuj dany żeton na jego właścicielu”.",
+                "traits": "<size 61>Stan. Zaraza.",
+                "type": "asset"
+            },
+            "back": {
+                "copyright": "© 2026 FFG",
+                "classes": [
+                    "reward"
+                ],
+                "collection_icon": "<image src=\"./icons/cob.svg\" color=\"inverted\">",
+                "collection_number": "93b",
+                "collection_total": "34/34",
+                "illustration": "./img/Taboo2/ChosenF.jpeg",
+                "illustration_pan_x": 109.0,
+                "illustration_pan_y": 268.0,
+                "illustration_scale": 1.2,
+                "illustrator": "Illus. Eli Ring",
+                "name_unique": "<unique>",
+                "subtitle": "Zmuszony się pożywić",
+                "text": "Zmutowana. Trwały. Nagroda.\nDostajesz +1 <combat> i +1 <Agility>.\nKażdy badacz traktuje każdy żeton <blood> wylosowany podczas testu jako „–2. Odkryj kolejny żeton. Po rozpatrzeniu tego testu zapieczętuj dany żeton na właścicielu atutu Wybraniec Zburamoarte”.\n<free> Wyczerp tę kartę i uwolnij 1 zapieczętowany na tobie żeton <blood>: zadaj 1 obrażenie wrogowi w twojej lokalizacji i wylecz 1 obrażenie. Jeśli żaden żeton <blood> nie jest na tobie zapieczętowany, odwróć tę kartę.",
+                "traits": "<size 61>Stan. Zaraza.",
+                "type": "asset"
+            },
+            "encounter_set": "4bb9ffa5-62a7-498b-b897-ad9c77d3453d"
+        },
+        "267b1776-9624-4b55-a7ed-c3919d5e5032": {
+            "name": "New Card",
+            "id": "267b1776-9624-4b55-a7ed-c3919d5e5032",
+            "front": {
+                "classes": [
+                    "survivor"
+                ],
+                "type": "event"
+            },
+            "back": {
+                "type": "player"
+            },
+            "$added": true
+        },
+        "60362-t": {
+            "name": "Marcus Sengstacke",
+            "amount": 2,
+            "front": {
+                "name": "Marcus Sengstacke",
+                "copyright": "© 2026 FFG",
+                "classes": [
+                    "rogue"
+                ],
+                "collection_icon": "<image src=\"./icons/andre.svg\" color=\"inverted\">",
+                "collection_number": "12",
+                "cost": "3",
+                "flavor_text": "„Jestem pewien, że miasto dowie się o twoich osiągnięciach”.<br>",
+                "health": "1",
+                "icons": "WI",
+                "illustration": "./img/Taboo2/Marcus.jpg",
+                "illustration_pan_x": 115.0,
+                "illustration_pan_y": 260.0,
+                "illustration_scale": 1.2,
+                "illustrator": "Illus. Derek D. Edgell",
+                "level": "0",
+                "sanity": "2",
+                "slots": [
+                    "ally"
+                ],
+                "subtitle": "Hojny dobroczyńca",
+                "text": "Zmutowana.\nZyskujesz 1 dodatkowy zasób podczas fazy utrzymania.\n<b>Wymuszony</b> – Po tym, jak twój test umiejętności zakończy się porażką: wyczerp Marcusa Sengstacke’a albo zadaj mu<br>1 punkt przerażenia.",
+                "traits": "Sprzymierzeniec. Opiekun.",
+                "type": "asset"
+            },
+            "back": {
+                "type": "player"
+            }
+        },
+        "60370-t": {
+            "name": "Za drzwiami",
+            "front": {
+                "name": "Za drzwiami",
+                "copyright": "© 2026 FFG",
+                "classes": [
+                    "rogue"
+                ],
+                "collection_icon": "<image src=\\\"./icons/andre.svg\\\" color=\\\"inverted\\\">",
+                "collection_number": "20",
+                "icons": "A",
+                "illustration": "./img/Taboo2/OutTheDoor.jpeg",
+                "illustration_pan_x": 134.0,
+                "illustration_pan_y": 240.0,
+                "illustration_scale": 1.27,
+                "illustrator": "Illus. Anders Finér",
+                "level": "0",
+                "text": "Zmutowana.\nPo tym, jak Za drzwiami zostanie przeznaczona do testu umiejętności, wykonujący go badacz zyskuje 2 zasoby. Jeśli ten test zakończy się porażką, dany badacz traci 2 zasoby.\n",
+                "traits": "Gambit.",
+                "type": "skill"
+            },
+            "back": {
+                "type": "player"
+            }
+        },
+        "60373-t": {
+            "name": "Za drzwiami",
+            "id": "60373-t",
+            "front": {
+                "name": "Za drzwiami",
+                "copyright": "© 2026 FFG",
+                "classes": [
+                    "rogue"
+                ],
+                "collection_icon": "<image src=\\\"./icons/andre.svg\\\" color=\\\"inverted\\\">",
+                "collection_number": "23",
+                "icons": "A",
+                "illustration": "./img/Taboo2/OutTheDoor.jpeg",
+                "illustration_pan_x": 134.0,
+                "illustration_pan_y": 240.0,
+                "illustration_scale": 1.27,
+                "illustrator": "Illus. Anders Finér",
+                "level": "1",
+                "text": "Zmutowana.\nPo tym, jak Za drzwiami zostanie przeznaczona do testu umiejętności, wykonujący go badacz zyskuje 4 zasoby. Jeśli ten test zakończy się porażką, dany badacz traci 4 zasoby.\n",
+                "traits": "Gambit.",
+                "type": "skill"
+            },
+            "back": {
+                "type": "player"
+            }
+        },
+        "60375-t": {
+            "name": "Marcus Sengstacke",
+            "amount": 2,
+            "front": {
+                "name": "Marcus Sengstacke",
+                "copyright": "© 2026 FFG",
+                "classes": [
+                    "rogue"
+                ],
+                "collection_icon": "<image src=\"./icons/andre.svg\" color=\"inverted\">",
+                "collection_number": "25",
+                "cost": "2",
+                "flavor_text": "„Jestem pewien, że miasto dowie się o twoich osiągnięciach”.<br>",
+                "health": "1",
+                "icons": "WI",
+                "illustration": "./img/Taboo2/Marcus.jpg",
+                "illustration_pan_x": 115.0,
+                "illustration_pan_y": 260.0,
+                "illustration_scale": 1.2,
+                "illustrator": "Illus. Derek D. Edgell",
+                "level": "2",
+                "sanity": "3",
+                "slots": [
+                    "ally"
+                ],
+                "subtitle": "Hojny dobroczyńca",
+                "text": "Zmutowana.\nZyskujesz 1 dodatkowy zasób podczas fazy utrzymania.\n<b>Wymuszony</b> – Po tym, jak twój test umiejętności zakończy się porażką: wyczerp Marcusa Sengstacke’a albo zadaj mu<br>1 punkt przerażenia.",
+                "traits": "Sprzymierzeniec. Opiekun.",
+                "type": "asset"
+            },
+            "back": {
+                "type": "player"
+            }
+        },
+        "60563-t": {
+            "name": "Na czatach",
+            "amount": 2,
+            "front": {
+                "copyright": "© 2026 FFG",
+                "classes": [
+                    "survivor"
+                ],
+                "collection_icon": "<image color=\"inverted\" src=\"./icons/miguel.svg\">",
+                "collection_number": "13",
+                "cost": "2",
+                "icons": "IAQ",
+                "illustration": "./img/Taboo2/Glassing.png",
+                "illustration_pan_x": 27.0,
+                "illustration_pan_y": 10.0,
+                "illustration_scale": 1.33,
+                "illustrator": "Illus. Rob Laskey",
+                "level": "0",
+                "text": "Zmutowana.\nDołącz do twojej lokalizacji. Limit 1 <t>Pułapka</t> na lokalizację.\n<reaction> Po tym, jak wróg wejdzie do lokalizacji, do której dołączono tę kartę, wyczerp Na czatach: <b>Badanie</b> (<intellect><br>lub <agility>). Zbadaj lokalizację, do której dołączono tę kartę. Dostajesz +1 do wartości umiejętności do tego badania. Jeśli test zakończy się sukcesem, możesz odrzucić Na czatach, aby odkryć 1 dodatkową wskazówkę w tej lokalizacji. (<i>Możesz aktywować tę zdolność<br>z dowolnej lokalizacji</i>).",
+                "traits": "Informacja. Pułapka.",
+                "type": "event"
+            },
+            "back": {
+                "type": "player"
+            }
+        }
+    },
+    "encounter_sets": {
+        "4bb9ffa5-62a7-498b-b897-ad9c77d3453d": {
+            "name": "Blood money",
+            "code": null,
+            "icon": "./icons/blood_money.svg",
+            "cards": [],
+            "order": 1
+        }
+    },
+    "guides": {},
+    "parent": "Taboo2.json",
+    "project": {
+        "name": "Taboo2",
+        "code": "T2",
+        "icon": "",
+        "meta": {
+            "language": "pl"
+        }
+    },
+    "type": "modification"
+}
